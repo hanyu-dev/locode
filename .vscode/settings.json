@@ -1,0 +1,13 @@
+{
+    "rust-analyzer.cargo.features": [
+        "_dev_build_fresh",
+        "feat-iso3166-short-name-en",
+        "feat-iso3166-short-name-uppercase-en",
+        "feat-iso3166-full-name-en",
+        "feat-iso3166-short-name-zh",
+        "feat-iata-city-from-code",
+        "feat-iata-city-time-zone",
+        "feat-iata-city-country",
+        "feat-iata-city-name"
+    ]
+}
