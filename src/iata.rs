@@ -424,7 +424,7 @@ mapping! {
     APT US => Some("Powells Crossroads"), "America/Chicago";
     APU BR => None, "America/Sao_Paulo";
     APV US => Some("Apple Valley"), "America/Los_Angeles";
-    APW WS => Some("Satapuala"), "Pacific/Apia";
+    APW WS => Some("Apia"), "Pacific/Apia";
     APX BR => Some("Apucarana"), "America/Sao_Paulo";
     APY BR => Some("Morros"), "America/Fortaleza";
     APZ AR => Some("Zapala"), "America/Argentina/Salta";
@@ -499,7 +499,7 @@ mapping! {
     ATI UY => Some("Artigas"), "America/Montevideo";
     ATJ MG => Some("Antsirabe"), "Indian/Antananarivo";
     ATK US => None, "America/Anchorage";
-    ATL US => Some("Hapeville"), "America/New_York";
+    ATL US => Some("Mableton"), "America/New_York";
     ATM BR => Some("Altamira"), "America/Santarem";
     ATN PG => None, "Pacific/Port_Moresby";
     ATO US => Some("Athens"), "America/New_York";
@@ -687,7 +687,7 @@ mapping! {
     BCX RU => Some("Lomovka"), "Asia/Yekaterinburg";
     BCY ET => Some("Felege Neway"), "Africa/Addis_Ababa";
     BCZ AU => None, "Australia/Darwin";
-    BDA BM => Some("Saint George"), "Atlantic/Bermuda";
+    BDA BM => None, "Atlantic/Bermuda";
     BDB AU => Some("Thabeban"), "Australia/Brisbane";
     BDC BR => Some("Barra do Corda"), "America/Fortaleza";
     BDD AU => None, "Australia/Brisbane";
@@ -718,7 +718,7 @@ mapping! {
     BED US => Some("Bedford"), "America/New_York";
     BEE AU => None, "Australia/Perth";
     BEF NI => Some("Bluefields"), "America/Managua";
-    BEG RS => Some("Novi Banovci"), "Europe/Belgrade";
+    BEG RS => Some("Surcin"), "Europe/Belgrade";
     BEH US => Some("Benton Heights"), "America/Detroit";
     BEI ET => Some("Asosa"), "Africa/Addis_Ababa";
     BEJ ID => None, "Asia/Makassar";
@@ -728,7 +728,7 @@ mapping! {
     BEN LY => Some("Benghazi"), "Africa/Tripoli";
     BEP IN => Some("Bellary"), "Asia/Kolkata";
     BEQ GB => Some("Thetford"), "Europe/London";
-    BER DE => Some("Tegel"), "Europe/Berlin";
+    BER DE => None, "Europe/Berlin";
     BES FR => Some("Guipavas"), "Europe/Paris";
     BET US => None, "America/Anchorage";
     BEU AU => None, "Australia/Brisbane";
@@ -806,7 +806,7 @@ mapping! {
     BHV PK => Some("Bahawalpur"), "Asia/Karachi";
     BHX GB => Some("Bickenhill"), "Europe/London";
     BHY CN => Some("Beihai"), "Asia/Chongqing";
-    BHZ BR => Some("Lagoa Santa"), "America/Sao_Paulo";
+    BHZ BR => Some("Santa Luzia"), "America/Sao_Paulo";
     BIA FR => Some("Borgo"), "Europe/Paris";
     BIB SO => Some("Baidoa"), "Africa/Mogadishu";
     BIC FR => Some("Bangor"), "Europe/Paris";
@@ -818,7 +818,7 @@ mapping! {
     BIJ PG => None, "Pacific/Port_Moresby";
     BIK ID => Some("Biak"), "Asia/Jayapura";
     BIL US => Some("Billings"), "America/Denver";
-    BIM BS => None, "America/Nassau";
+    BIM BS => Some("Alice Town"), "America/Nassau";
     BIN AF => Some("Bamyan"), "Asia/Kabul";
     BIO ES => Some("Sondika"), "Europe/Madrid";
     BIP AU => None, "Australia/Brisbane";
@@ -850,7 +850,7 @@ mapping! {
     BJP BR => Some("Braganca Paulista"), "America/Sao_Paulo";
     BJQ OM => None, "Asia/Muscat";
     BJR ET => Some("Bahir Dar"), "Africa/Addis_Ababa";
-    BJS CN => Some("Lixian"), "Asia/Shanghai";
+    BJS CN => None, "Asia/Shanghai";
     BJT LK => Some("Beruwala"), "Asia/Colombo";
     BJU NP => None, "Asia/Kathmandu";
     BJV TR => Some("Kiulukioi"), "Europe/Istanbul";
@@ -866,7 +866,7 @@ mapping! {
     BKH US => None, "Pacific/Honolulu";
     BKI MY => Some("Putatan"), "Asia/Kuching";
     BKJ GN => Some("Boke"), "Africa/Conakry";
-    BKK TH => Some("Don Mueang"), "Asia/Bangkok";
+    BKK TH => Some("Lat Krabang"), "Asia/Bangkok";
     BKM MY => None, "Asia/Kuching";
     BKN TM => Some("Balkanabat"), "Asia/Ashgabat";
     BKO ML => Some("Bamako"), "Africa/Bamako";
@@ -1016,7 +1016,7 @@ mapping! {
     BRE DE => Some("Bremen"), "Europe/Berlin";
     BRG US => Some("Whitesburg"), "America/New_York";
     BRH PG => None, "Pacific/Port_Moresby";
-    BRI BR => Some("Bauru"), "America/Sao_Paulo";
+    BRI IT => Some("San Paolo"), "Europe/Rome";
     BRJ AU => None, "Australia/Melbourne";
     BRK AU => None, "Australia/Sydney";
     BRL US => Some("Burlington"), "America/Chicago";
@@ -1028,7 +1028,7 @@ mapping! {
     BRR GB => None, "Europe/London";
     BRS GB => Some("Butcombe"), "Europe/London";
     BRT AU => None, "Australia/Darwin";
-    BRU BE => Some("Zaventem"), "Europe/Brussels";
+    BRU BE => Some("Charleroi"), "Europe/Brussels";
     BRV DE => Some("Ihlienworth"), "Europe/Berlin";
     BRW US => None, "America/Anchorage";
     BRX DO => Some("Santa Cruz de Barahona"), "America/Santo_Domingo";
@@ -1058,10 +1058,9 @@ mapping! {
     BSW US => None, "America/Anchorage";
     BSX MM => Some("Pathein"), "Asia/Rangoon";
     BSY SO => Some("Baardheere"), "Africa/Mogadishu";
-    BSZ US => None, "America/Anchorage";
     BTA CM => Some("Bertoua"), "Africa/Douala";
     BTB CG => Some("Mongoumba"), "Africa/Brazzaville";
-    BTC LK => None, "Asia/Colombo";
+    BTC LK => Some("Batticaloa"), "Asia/Colombo";
     BTD AU => None, "Australia/Darwin";
     BTE SL => Some("Pujehun"), "Africa/Freetown";
     BTF US => Some("Bountiful"), "America/Denver";
@@ -1202,7 +1201,7 @@ mapping! {
     BZB MZ => None, "Africa/Maputo";
     BZC BR => Some("Armacao de Buzios"), "America/Sao_Paulo";
     BZD AU => None, "Australia/Sydney";
-    BZE BZ => Some("Belize City"), "America/Belize";
+    BZE BZ => None, "America/Belize";
     BZG PL => Some("Bydgoszcz"), "Europe/Warsaw";
     BZH ZW => Some("Siavonga"), "Africa/Harare";
     BZI TR => Some("Balikesir"), "Europe/Istanbul";
@@ -1238,7 +1237,7 @@ mapping! {
     CAP HT => Some("Okap"), "America/Port-au-Prince";
     CAQ CO => Some("Caceres"), "America/Bogota";
     CAR US => Some("Caribou"), "America/New_York";
-    CAS MA => Some("Nouaseur"), "Africa/Casablanca";
+    CAS MA => Some("Casablanca"), "Africa/Casablanca";
     CAT PT => Some("Lisbon"), "Europe/Lisbon";
     CAU BR => Some("Caruaru"), "America/Recife";
     CAV AO => None, "Africa/Luanda";
@@ -1272,7 +1271,7 @@ mapping! {
     CBY AU => None, "Australia/Brisbane";
     CBZ US => None, "America/Sitka";
     CCA US => None, "America/Chicago";
-    CCB US => Some("Upland"), "America/Los_Angeles";
+    CCB US => Some("Claremont"), "America/Los_Angeles";
     CCC CU => Some("Moron"), "America/Havana";
     CCF FR => Some("Pennautier"), "Europe/Paris";
     CCG US => Some("Crane"), "America/Chicago";
@@ -1388,7 +1387,7 @@ mapping! {
     CHF KR => Some("Changwon"), "Asia/Seoul";
     CHG CN => Some("Chaoyang"), "Asia/Shanghai";
     CHH PE => Some("Chachapoyas"), "America/Lima";
-    CHI US => Some("Wheeling"), "America/Chicago";
+    CHI US => None, "America/Chicago";
     CHJ ZW => Some("Chipinge"), "Africa/Harare";
     CHK US => Some("Chickasha"), "America/Chicago";
     CHL US => Some("Challis"), "America/Boise";
@@ -1441,7 +1440,7 @@ mapping! {
     CJN US => Some("El Cajon"), "America/Los_Angeles";
     CJS MX => Some("Ciudad Juarez"), "America/Ojinaga";
     CJT MX => Some("La Trinitaria"), "America/Mexico_City";
-    CJU KR => None, "Asia/Seoul";
+    CJU KR => Some("Jeju-si"), "Asia/Seoul";
     CJZ BR => Some("Cajazeiras"), "America/Fortaleza";
     CKA US => Some("Cherokee"), "America/Chicago";
     CKB US => Some("Bridgeport"), "America/New_York";
@@ -1466,7 +1465,7 @@ mapping! {
     CKZ TR => Some("Canakkale"), "Europe/Istanbul";
     CLA BD => Some("Comilla"), "Asia/Dhaka";
     CLC US => None, "America/Chicago";
-    CLE US => Some("Cleveland"), "America/New_York";
+    CLE US => Some("Highland Heights"), "America/New_York";
     CLG US => Some("Coalinga"), "America/Los_Angeles";
     CLH AU => Some("Dunedoo"), "Australia/Sydney";
     CLI US => Some("Clinton"), "America/Chicago";
@@ -1479,7 +1478,7 @@ mapping! {
     CLQ MX => Some("Cuauhtemoc"), "America/Mexico_City";
     CLR US => Some("Calipatria"), "America/Los_Angeles";
     CLS US => Some("Chehalis"), "America/Los_Angeles";
-    CLT US => Some("Charlotte"), "America/New_York";
+    CLT US => None, "America/New_York";
     CLU US => Some("Columbus"), "America/Indiana/Indianapolis";
     CLV BR => Some("Caldas Novas"), "America/Sao_Paulo";
     CLW US => Some("Clearwater"), "America/New_York";
@@ -1493,7 +1492,7 @@ mapping! {
     CME MX => Some("Ciudad del Carmen"), "America/Merida";
     CMF FR => Some("Voglans"), "Europe/Paris";
     CMG BR => None, "America/Campo_Grande";
-    CMH US => Some("Obetz"), "America/New_York";
+    CMH US => Some("Gahanna"), "America/New_York";
     CMI US => Some("Savoy"), "America/Chicago";
     CMJ TW => None, "Asia/Taipei";
     CMK MW => Some("Monkey Bay"), "Africa/Blantyre";
@@ -1552,10 +1551,10 @@ mapping! {
     COP US => Some("Cooperstown"), "America/New_York";
     COQ MN => None, "Asia/Choibalsan";
     COR AR => Some("Villa Allende"), "America/Argentina/Cordoba";
-    COS US => Some("Security-Widefield"), "America/Denver";
+    COS US => Some("Cimarron Hills"), "America/Denver";
     COT US => Some("Cotulla"), "America/Chicago";
     COU US => Some("Ashland"), "America/Chicago";
-    COV PT => Some("Covilha"), "Europe/Lisbon";
+    COV TR => Some("Tarsus"), "Europe/Istanbul";
     COW CL => Some("Los Andes"), "America/Santiago";
     COY AU => None, "Australia/Perth";
     COZ DO => Some("Constanza"), "America/Santo_Domingo";
@@ -1598,7 +1597,7 @@ mapping! {
     CRK PH => Some("Santol"), "Asia/Manila";
     CRM PH => Some("Bobon"), "Asia/Manila";
     CRO US => Some("Corcoran"), "America/Los_Angeles";
-    CRP US => None, "America/Chicago";
+    CRP US => Some("Corpus Christi"), "America/Chicago";
     CRQ BR => Some("Nova Vicosa"), "America/Bahia";
     CRR AR => Some("Hersilia"), "America/Argentina/Cordoba";
     CRS US => Some("Corsicana"), "America/Chicago";
@@ -1687,13 +1686,13 @@ mapping! {
     CVC AU => Some("Cleve"), "Australia/Adelaide";
     CVE CO => Some("San Antero"), "America/Bogota";
     CVF FR => Some("Courchevel"), "Europe/Paris";
-    CVG US => Some("Oakbrook"), "America/New_York";
+    CVG US => Some("Hebron"), "America/New_York";
     CVH AR => None, "America/Argentina/Salta";
     CVI AR => Some("Caleta Olivia"), "America/Argentina/Rio_Gallegos";
     CVJ MX => Some("Cuernavaca"), "America/Mexico_City";
     CVL PG => None, "Pacific/Port_Moresby";
     CVM MX => Some("Ciudad Victoria"), "America/Monterrey";
-    CVN US => Some("Cannon Air Force Base"), "America/Denver";
+    CVN US => Some("Texico"), "America/Denver";
     CVO US => Some("Albany"), "America/Los_Angeles";
     CVQ AU => None, "Australia/Perth";
     CVR US => Some("Marina del Rey"), "America/Los_Angeles";
@@ -1784,7 +1783,7 @@ mapping! {
     DAU PG => None, "Pacific/Port_Moresby";
     DAV PA => Some("Pedregal"), "America/Panama";
     DAX CN => Some("Xiwai"), "Asia/Shanghai";
-    DAY US => Some("Dayton"), "America/New_York";
+    DAY US => Some("Union"), "America/New_York";
     DAZ AF => Some("Nusay"), "Asia/Kabul";
     DBA PK => Some("Dalbandin"), "Asia/Karachi";
     DBB EG => Some("Al `Alamayn"), "Africa/Cairo";
@@ -1829,7 +1828,7 @@ mapping! {
     DEI SC => None, "Indian/Mahe";
     DEL IN => Some("Gurgaon"), "Asia/Kolkata";
     DEM ET => Some("Dembi Dolo"), "Africa/Addis_Ababa";
-    DEN US => Some("Aurora"), "America/Denver";
+    DEN US => None, "America/Denver";
     DEO US => Some("Melvindale"), "America/Detroit";
     DEP IN => None, "Asia/Kolkata";
     DEQ CN => Some("Leidian"), "Asia/Shanghai";
@@ -1911,7 +1910,7 @@ mapping! {
     DLC CN => Some("Dalian"), "Asia/Shanghai";
     DLE FR => Some("Choisey"), "Europe/Paris";
     DLG US => None, "America/Anchorage";
-    DLH US => Some("Duluth"), "America/Chicago";
+    DLH US => Some("Hermantown"), "America/Chicago";
     DLI VN => Some("Duc Trong"), "Asia/Ho_Chi_Minh";
     DLK AU => None, "Australia/Adelaide";
     DLL US => Some("Dillon"), "America/New_York";
@@ -1995,11 +1994,11 @@ mapping! {
     DRJ SR => None, "America/Paramaribo";
     DRK CR => None, "America/Costa_Rica";
     DRN AU => None, "Australia/Brisbane";
-    DRO US => None, "America/Denver";
+    DRO US => Some("Bayfield"), "America/Denver";
     DRP PH => None, "Asia/Manila";
     DRR AU => None, "Australia/Brisbane";
     DRS DE => None, "Europe/Berlin";
-    DRT US => Some("Ciudad Acuna"), "America/Chicago";
+    DRT US => Some("Del Rio"), "America/Chicago";
     DRU US => Some("Philipsburg"), "America/Denver";
     DRV MV => Some("Open Stage"), "Indian/Maldives";
     DRW AU => Some("Ludmilla"), "Australia/Darwin";
@@ -2027,7 +2026,7 @@ mapping! {
     DTL US => Some("Detroit Lakes"), "America/Chicago";
     DTM DE => Some("Holzwickede"), "Europe/Berlin";
     DTR US => None, "America/Los_Angeles";
-    DTT US => Some("Belleville"), "America/Detroit";
+    DTT US => Some("Romulus"), "America/Detroit";
     DTU CN => Some("Baoquan"), "Asia/Shanghai";
     DUA US => Some("Durant"), "America/Chicago";
     DUB IE => Some("Beaumont"), "Europe/Dublin";
@@ -2041,7 +2040,7 @@ mapping! {
     DUM ID => Some("Bagan Besar"), "Asia/Jakarta";
     DUN GL => None, "America/Godthab";
     DUQ CA => Some("Duncan"), "America/Vancouver";
-    DUR ZA => Some("Ballitoville"), "Africa/Johannesburg";
+    DUR ZA => Some("Durban"), "Africa/Johannesburg";
     DUS DE => Some("Weeze"), "Europe/Berlin";
     DUT US => None, "America/Nome";
     DVD MG => None, "Indian/Antananarivo";
@@ -2056,7 +2055,7 @@ mapping! {
     DWD SA => Some("Ad Dawadimi"), "Asia/Riyadh";
     DWO LK => Some("Battaramulla South"), "Asia/Colombo";
     DWR AF => Some("Markaz-e Hukumat-e Darweshan"), "Asia/Kabul";
-    DXB AE => None, "Asia/Dubai";
+    DXB AE => Some("Dubai"), "Asia/Dubai";
     DXD AU => None, "Australia/Brisbane";
     DXE US => Some("Madison"), "America/Chicago";
     DXJ CN => None, "Asia/Shanghai";
@@ -2268,7 +2267,7 @@ mapping! {
     ESG PY => None, "America/Asuncion";
     ESH GB => Some("Lancing"), "Europe/London";
     ESI BR => Some("Itacarambi"), "America/Sao_Paulo";
-    ESK TR => Some("Eskisehir"), "Europe/Istanbul";
+    ESK TR => None, "Europe/Istanbul";
     ESL RU => Some("Troitskoye"), "Europe/Moscow";
     ESM EC => Some("Esmeraldas"), "America/Guayaquil";
     ESN US => Some("Easton"), "America/New_York";
@@ -2282,12 +2281,12 @@ mapping! {
     ETB US => Some("West Bend"), "America/Chicago";
     ETD AU => None, "Australia/Adelaide";
     ETE ET => Some("Doka"), "Africa/Addis_Ababa";
-    ETH IL => Some("Eilat"), "Asia/Jerusalem";
+    ETH IL => None, "Asia/Jerusalem";
     ETL RU => Some("Svetlaya"), "Asia/Vladivostok";
     ETN US => Some("Eastland"), "America/Chicago";
     ETR EC => Some("Santa Rosa"), "America/Guayaquil";
     ETS US => Some("Enterprise"), "America/Chicago";
-    ETZ FR => Some("Verny"), "Europe/Paris";
+    ETZ FR => Some("Essey-les-Nancy"), "Europe/Paris";
     EUA TO => Some("`Ohonua"), "Pacific/Tongatapu";
     EUC AU => None, "Australia/Eucla";
     EUE US => Some("Eureka"), "America/Los_Angeles";
@@ -2304,7 +2303,7 @@ mapping! {
     EVG SE => Some("Sveg"), "Europe/Stockholm";
     EVH AU => Some("Evans Head"), "Australia/Sydney";
     EVM US => Some("Eveleth"), "America/Chicago";
-    EVN AM => Some("Arbat'"), "Asia/Yerevan";
+    EVN AM => Some("Yerevan"), "Asia/Yerevan";
     EVV US => Some("Melody Hill"), "America/Chicago";
     EVW US => Some("Evanston"), "America/Denver";
     EVX FR => Some("Evreux"), "Europe/Paris";
@@ -2334,12 +2333,12 @@ mapping! {
     FAF US => None, "America/New_York";
     FAG IS => None, "Atlantic/Reykjavik";
     FAH AF => Some("Farah"), "Asia/Kabul";
-    FAI US => Some("College"), "America/Anchorage";
+    FAI US => None, "America/Anchorage";
     FAJ PR => Some("Luis M. Cintron"), "America/Puerto_Rico";
     FAK US => None, "America/Sitka";
     FAL US => Some("Nueva Ciudad Guerrero"), "America/Chicago";
     FAM US => Some("Farmington"), "America/Chicago";
-    FAO PT => Some("Faro"), "Europe/Lisbon";
+    FAO PT => None, "Europe/Lisbon";
     FAQ PG => None, "Pacific/Port_Moresby";
     FAR US => Some("Oakport"), "America/Chicago";
     FAS IS => Some("Eskifjoerdur"), "Atlantic/Reykjavik";
@@ -2417,7 +2416,7 @@ mapping! {
     FLH GB => None, "Europe/London";
     FLI IS => None, "Atlantic/Reykjavik";
     FLJ US => None, "America/Anchorage";
-    FLL US => Some("Dania Beach"), "America/New_York";
+    FLL US => None, "America/New_York";
     FLM PY => Some("Filadelfia"), "America/Asuncion";
     FLN BR => Some("Carianos"), "America/Sao_Paulo";
     FLO US => Some("Florence"), "America/New_York";
@@ -2441,8 +2440,8 @@ mapping! {
     FMS US => Some("Fort Madison"), "America/Chicago";
     FMT MV => None, "Indian/Maldives";
     FMU US => Some("Florence"), "America/Los_Angeles";
-    FMY US => Some("Pine Manor"), "America/New_York";
-    FNA SL => Some("Hastings"), "Africa/Freetown";
+    FMY US => Some("Gateway"), "America/New_York";
+    FNA SL => Some("Masoyila"), "Africa/Freetown";
     FNB DE => Some("Trollenhagen"), "Europe/Berlin";
     FNC PT => Some("Machico"), "Atlantic/Madeira";
     FND MV => Some("Funadhoo"), "Indian/Maldives";
@@ -2474,7 +2473,7 @@ mapping! {
     FPO BS => Some("Freeport"), "America/Nassau";
     FPR US => Some("Fort Pierce"), "America/New_York";
     FPY US => Some("Perry"), "America/New_York";
-    FRA DE => Some("Lautzenhausen"), "Europe/Berlin";
+    FRA DE => Some("Neu Isenburg"), "Europe/Berlin";
     FRB AU => Some("Forbes"), "Australia/Sydney";
     FRC BR => Some("Franca"), "America/Sao_Paulo";
     FRD US => None, "America/Los_Angeles";
@@ -2529,7 +2528,7 @@ mapping! {
     FVL AU => None, "Australia/Perth";
     FVM MV => Some("Fuvahmulah"), "Indian/Maldives";
     FVR AU => None, "Australia/Perth";
-    FWA US => Some("Fort Wayne"), "America/Indiana/Indianapolis";
+    FWA US => Some("Ossian"), "America/Indiana/Indianapolis";
     FWL US => None, "America/Anchorage";
     FWM GB => Some("Fort William"), "Europe/London";
     FXM US => None, "America/Anchorage";
@@ -2540,7 +2539,7 @@ mapping! {
     FYN CN => Some("Kalatongke"), "Asia/Shanghai";
     FYT TD => Some("Faya-Largeau"), "Africa/Ndjamena";
     FYU US => None, "America/Anchorage";
-    FYV US => Some("Greenland"), "America/Chicago";
+    FYV US => Some("Cave Springs"), "America/Chicago";
     FZL AZ => Some("Fuzuli"), "Asia/Baku";
     FZO GB => Some("Almondsbury"), "Europe/London";
     GAA CO => Some("Guamal"), "America/Bogota";
@@ -2557,7 +2556,7 @@ mapping! {
     GAL US => None, "America/Anchorage";
     GAM US => None, "America/Nome";
     GAN MV => Some("Hithadhoo"), "Indian/Maldives";
-    GAO CU => Some("Guantanamo"), "America/Havana";
+    GAO CU => None, "America/Havana";
     GAP PG => None, "Pacific/Port_Moresby";
     GAQ ML => Some("Gao"), "Africa/Bamako";
     GAR PG => None, "Pacific/Port_Moresby";
@@ -2705,7 +2704,7 @@ mapping! {
     GKN US => None, "America/Anchorage";
     GKO GA => Some("Booue"), "Africa/Libreville";
     GKT US => Some("Sevierville"), "America/New_York";
-    GLA GB => Some("Prestwick"), "Europe/London";
+    GLA GB => Some("Inchinnan"), "Europe/London";
     GLB US => None, "America/Phoenix";
     GLC ET => None, "Africa/Addis_Ababa";
     GLD US => Some("Goodland"), "America/Denver";
@@ -2827,7 +2826,7 @@ mapping! {
     GSM IR => Some("Bandar-e Khamir"), "Asia/Tehran";
     GSN AU => None, "Australia/Adelaide";
     GSO US => Some("Oak Ridge"), "America/New_York";
-    GSP US => Some("Mauldin"), "America/New_York";
+    GSP US => Some("Greenville"), "America/New_York";
     GSQ EG => None, "Africa/Cairo";
     GSR SO => None, "Africa/Mogadishu";
     GSS ZA => Some("Graksop"), "Africa/Johannesburg";
@@ -2933,12 +2932,12 @@ mapping! {
     HAJ DE => Some("Langenhagen"), "Europe/Berlin";
     HAK CN => None, "Asia/Shanghai";
     HAL NA => None, "Africa/Windhoek";
-    HAM DE => Some("Fuhlsbuettel"), "Europe/Berlin";
+    HAM DE => Some("Gross Gronau"), "Europe/Berlin";
     HAN VN => Some("Soc Son"), "Asia/Ho_Chi_Minh";
     HAO US => Some("Hamilton"), "America/New_York";
     HAP AU => None, "Australia/Brisbane";
     HAQ MV => Some("Dhidhdhoo"), "Indian/Maldives";
-    HAR US => Some("Middletown"), "America/New_York";
+    HAR US => Some("Steelton"), "America/New_York";
     HAS SA => Some("Hayil"), "Asia/Riyadh";
     HAT AU => None, "Australia/Brisbane";
     HAU NO => Some("Vedavagen"), "Europe/Oslo";
@@ -2990,7 +2989,7 @@ mapping! {
     HEH MM => None, "Asia/Rangoon";
     HEI DE => Some("Oesterdeichstrich"), "Europe/Berlin";
     HEK CN => Some("Xinfu"), "Asia/Shanghai";
-    HEL FI => Some("Hendon"), "Europe/Helsinki";
+    HEL FI => None, "Europe/Helsinki";
     HEO PG => None, "Pacific/Port_Moresby";
     HER GR => Some("Nea Alikarnassos"), "Europe/Athens";
     HES US => Some("Hermiston"), "America/Los_Angeles";
