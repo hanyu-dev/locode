@@ -13,7 +13,7 @@ readme = "README.md"
 repository = "https://github.com/hanyu-dev/locode"
 
 [dependencies]
-foldhash = { version = "0.1.5", optional = true }
+foldhash = { version = "0.2.0", optional = true }
 
 [features]
 default = ["feat-iso3166", "feat-iata-city"]
@@ -61,9 +61,9 @@ feat-build-fresh = ["_dev_build_fresh"]
 _dev_build_fresh = []
 
 [build-dependencies]
-csv = "1.3.1"
-serde = "1.0.219"
-serde_derive = "1.0.219"
+csv = "1.4"
+serde = "1.0"
+serde_derive = "1.0"
 
 [profile.dev]
 debug = false # for faster rust-analyzer

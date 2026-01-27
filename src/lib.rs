@@ -34,7 +34,7 @@ pub mod iata {
 }
 
 #[cfg(feature = "feat-iso3166")]
-pub use iso3166::Iso3166;
+pub use crate::iso3166::Iso3166;
 
 #[cfg(feature = "feat-iata-city")]
-pub use iata::City as IataCity;
+pub use crate::iata::City as IataCity;
